@@ -1,0 +1,44 @@
+<div align="center">
+
+<h1>marry Christmas</h1>
+
+一场藏在浏览器里的圣诞夜。戴上耳机，跟着白角鹿的铃声去找三颗星。
+
+**[🎄 走进雪林 · Play in browser](https://feather011.github.io/marry-Christmas/)**　 · 　[下载离线版 · Download HTML](https://github.com/feather011/marry-Christmas/raw/refs/heads/main/index.html)
+
+[![白角鹿站在圣诞树旁，极光下的雪橇飞过月亮](preview.jpg)](https://feather011.github.io/marry-Christmas/)
+
+*Follow the stag through the snow, find three lost stars, and bring them back to the tree.*
+
+</div>
+
+## 从一串蹄印出发
+
+靠近围着红围巾的白角鹿，按 **E** 摸摸它。沿着蹄印穿过雪林，留意红邮筒、冰面上的倒影，还有小木屋前的灯光。集齐三颗星，回到树前按 **E**。记得抬头。
+
+<p align="center">
+  <img src="gallery/lake.jpg" width="49%" alt="月光下的冰湖和雪花灯">
+  <img src="gallery/cabin.jpg" width="49%" alt="壁炉旁的热可可、饼干和水晶球">
+</p>
+
+## 操作
+
+| 动作 | 键盘和鼠标 | 触屏 |
+| --- | --- | --- |
+| 行走与环视 | WASD 移动，鼠标环视 | 左侧滑动行走，右侧滑动环视 |
+| 互动 | 对准目标按 E | 轻触目标附近 |
+| 点亮提灯 | F | 长按右侧 |
+| 寻找星光 | H | 附近没有交互目标时轻触 |
+| 切换声音 | M | 长按左侧 |
+
+桌面上还可以按 **Shift** 奔跑、**空格** 跳跃、**P** 拍下没有界面提示的照片，按 **Esc** 释放鼠标。
+
+第一次点击或轻触后，音乐和环境音才会响起。可以切换为仅音效，听踩雪声、鹿铃和壁炉里的木柴声。
+
+## 离线运行与源码
+
+下载 [`index.html`](index.html)，用支持 WebGL 2 的浏览器打开即可。刷新会重新开始。
+
+- **画面** · Three.js r180。鹿的身体由连续曲面构成，蹄子按地面高度调整落点。松林使用实例化渲染，冰面会映出灯光和周围景物。
+- **声音** · Sound 生成的原创器乐与环境音内嵌在 HTML 中。Web Audio 根据玩家的朝向、距离和木门开合调整声场。
+- **源码** · 在 `index.html` 中搜索「下面是雪林的全部游戏逻辑」即可跳到场景代码。渲染库的 MIT 许可保留在文件内。

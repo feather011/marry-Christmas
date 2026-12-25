@@ -41,7 +41,7 @@
   <img src="gallery/gramophone.jpg" width="78%" alt="热可可和饼干旁的黄铜留声机">
 </p>
 
-选一张唱片进入雪林，轻触画面开始听。
+第一次进入雪林，轻触画面就能听到《Jingle Bells》。来过的朋友可以按 **5**，或[带着铃儿响叮当走进雪林](https://feather011.github.io/marry-Christmas/#jingle)。
 
 | 按键 | 唱片 | 配乐 |
 | --- | --- | --- |
@@ -49,6 +49,7 @@
 | 2 | [驯鹿快车](https://feather011.github.io/marry-Christmas/#sleigh) | 雪橇铃与轻快的拨弦 |
 | 3 | [炉边热可可](https://feather011.github.io/marry-Christmas/#cocoa) | 暖洋洋的摇摆爵士 |
 | 4 | [极光来信](https://feather011.github.io/marry-Christmas/#frost) | 空灵的竖琴与弦乐 |
+| 5 | [Jingle Bells · 铃儿响叮当](https://feather011.github.io/marry-Christmas/#jingle) | 默认曲，铃铛与拨弦 |
 
 ## 操作
 
@@ -58,7 +59,7 @@
 | 互动 | 对准目标按 E | 轻触目标附近 |
 | 点亮提灯 | F | 长按右侧 |
 | 寻找星光 | H | 附近没有交互目标时轻触 |
-| 换唱片 | 1–4 选曲，N 下一首，Shift + N 上一首 | 在屏幕顶部左滑下一首，右滑上一首 |
+| 换唱片 | 1–5 选曲，N 下一首，Shift + N 上一首 | 在屏幕顶部左滑下一首，右滑上一首 |
 | 切换声音 | M | 长按左侧 |
 
 桌面上还可以按 **Shift** 奔跑、**空格** 跳跃、**P** 拍下没有界面提示的照片，按 **Esc** 释放鼠标。
@@ -70,5 +71,5 @@
 下载 [`index.html`](index.html)，用支持 WebGL 2 的浏览器打开即可。刷新会重新开始。
 
 - **画面** · Three.js r180。鹿的身体由连续曲面构成，蹄子按地面高度调整落点。松林使用实例化渲染，冰面会映出灯光和周围景物。
-- **声音** · Sound 生成的原创器乐与环境音内嵌在 HTML 中。Web Audio 根据玩家的朝向、距离和木门开合调整声场。
+- **声音** · 《Jingle Bells》依据[1887 年《College Songs》第 70 页](https://archive.org/details/collegesongscoll00wait/page/70/mode/1up)收录的 James Pierpont 公版乐谱重新演奏。其余四首原创器乐与环境音由 Sound 生成。音频均已内嵌。Web Audio 根据玩家的朝向、距离和木门开合调整声场。
 - **源码** · 在 `index.html` 中搜索「下面是雪林的全部游戏逻辑」即可跳到场景代码。渲染库的 MIT 许可保留在文件内。
